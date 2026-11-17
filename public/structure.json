@@ -121,5 +121,10 @@
     "Objekte": {
       "Objekte": "theory-knowledge/objects.html"
     }
+  },
+  "LevelUP": {
+    "Mockup": {
+      "App-Mockup": "levelup/mockup.html"
+    }
   }
 }
