@@ -223,34 +223,106 @@
       Verbesserungen hier sind unter anderen komprimierte Bilder, Lazy Loading,
       Code minimieren (CSS/JS), CDN verwenden und Server Performance verbessern.
     </p>
-	<h3>Lighthouse (Google devtool Kategorie)</h3>
-	<h4>Lighthouse lernen</h4>
-<p>Es gibt eine offizielle Lighthouse Dokumentation unter <a href="https://developer.chrome.com/docs/lighthouse/overview?hl=de">CLICK ME</a></p>
-<p>Einen Bericht zu den Lighthouse-Berichten gibt es <a href="https://developer.chrome.com/docs/lighthouse/performance/performance-scoring?hl=de">HIER</a></p>
-<p>Cross-Browser-Testing gibt es <a href="https://developer.mozilla.org/de/docs/Learn_web_development/Extensions/Testing/Introduction">HIER</a></p>
+    <h3>Lighthouse (Google devtool Kategorie)</h3>
+    <h4>Lighthouse lernen</h4>
+    <p>
+      Es gibt eine offizielle Lighthouse Dokumentation unter
+      <a href="https://developer.chrome.com/docs/lighthouse/overview?hl=de"
+        >CLICK ME</a
+      >
+    </p>
+    <p>
+      Einen Bericht zu den Lighthouse-Berichten gibt es
+      <a
+        href="https://developer.chrome.com/docs/lighthouse/performance/performance-scoring?hl=de"
+        >HIER</a
+      >
+    </p>
+    <p>
+      Cross-Browser-Testing gibt es
+      <a
+        href="https://developer.mozilla.org/de/docs/Learn_web_development/Extensions/Testing/Introduction"
+        >HIER</a
+      >
+    </p>
 
-<h4>Ranking in den Ergebnissen</h4>
-<p>Je Nach Kategorie gibt es auch bei Werten von 100 folgende Risiken:</p>
-<ul>
-	<li>Performance 100 bedeutet sehr gute Messwerte im Lighthouse Test, aber es bedeutet nicht, dass jeder Besucher dieselbe Ladezeit erlebt.</li>
-	<li>Accessibility 100 bedeutet, dass alle bewerteten automatischen Prüfungen bestanden sind, aber es bedeutet nicht automatisch vollständige Barrierefreiheit oder WCAG-Konformität.</li>
-	<li>Best Practices 100 bedeutet, dass alle bewerteten Prüfungen bestanden sind, aber es bedeutet nicht, dass die Website fehlerfrei oder vollständig sicher ist.</li>
-	<li>SEO 100 bedeutet, dass alle bewerteten SEO-Prüfungen bestanden sind, aber es bedeutet nicht, dass das Ranking automatisch auf Platz 1 bzw gut ist.</li>
-</ul>
-<h4>Wo finde ich LCP, INP und CLS?</h4>
-<p>In Chrome findest du diese Werte über Google PageSpeed Insights unter https://pagespeed.web.dev/. Gib dort deine Website-URL ein. Unter „Core Web Vitals“ werden die realen Nutzungsdaten angezeigt, sofern genügend Felddaten vorhanden sind. Weiter unten findest du zusätzliche Lighthouse-Labormessungen. Alternativ kannst du in Chrome DevTools unter „Lighthouse“ und „Performance“ weitere Analysen durchführen. Beachte, dass INP nicht direkt im normalen Lighthouse-Labortest gemessen wird, da dafür reale Nutzerinteraktionen erforderlich sind.</p>
+    <h4>Ranking in den Ergebnissen</h4>
+    <p>Je Nach Kategorie gibt es auch bei Werten von 100 folgende Risiken:</p>
+    <ul>
+      <li>
+        Performance 100 bedeutet sehr gute Messwerte im Lighthouse Test, aber es
+        bedeutet nicht, dass jeder Besucher dieselbe Ladezeit erlebt.
+      </li>
+      <li>
+        Accessibility 100 bedeutet, dass alle bewerteten automatischen Prüfungen
+        bestanden sind, aber es bedeutet nicht automatisch vollständige
+        Barrierefreiheit oder WCAG-Konformität.
+      </li>
+      <li>
+        Best Practices 100 bedeutet, dass alle bewerteten Prüfungen bestanden
+        sind, aber es bedeutet nicht, dass die Website fehlerfrei oder
+        vollständig sicher ist.
+      </li>
+      <li>
+        SEO 100 bedeutet, dass alle bewerteten SEO-Prüfungen bestanden sind,
+        aber es bedeutet nicht, dass das Ranking automatisch auf Platz 1 bzw gut
+        ist.
+      </li>
+    </ul>
+    <h4>Wo finde ich LCP, INP und CLS?</h4>
+    <p>
+      In Chrome findest du diese Werte über Google PageSpeed Insights unter
+      https://pagespeed.web.dev/. Gib dort deine Website-URL ein. Unter „Core
+      Web Vitals“ werden die realen Nutzungsdaten angezeigt, sofern genügend
+      Felddaten vorhanden sind. Weiter unten findest du zusätzliche
+      Lighthouse-Labormessungen. Alternativ kannst du in Chrome DevTools unter
+      „Lighthouse“ und „Performance“ weitere Analysen durchführen. Beachte, dass
+      INP nicht direkt im normalen Lighthouse-Labortest gemessen wird, da dafür
+      reale Nutzerinteraktionen erforderlich sind.
+    </p>
 
-<h4>LCP (Largest Contentful Paint) – Ladegeschwindigkeit</h4>
-<p>LCP misst, wie lange es dauert, bis das größte sichtbare Inhaltselement im sichtbaren Seitenbereich dargestellt wird. Das kann beispielsweise ein großes Bild, ein Titel oder ein Textblock sein. Ein niedriger Wert bedeutet, dass Nutzer den Hauptinhalt schnell sehen. Zielwert: maximal 2,5 Sekunden. Zwischen 2,5 und 4 Sekunden besteht Verbesserungsbedarf. Über 4 Sekunden gilt der Wert als schlecht.</p>
+    <h4>LCP (Largest Contentful Paint) – Ladegeschwindigkeit</h4>
+    <p>
+      LCP misst, wie lange es dauert, bis das größte sichtbare Inhaltselement im
+      sichtbaren Seitenbereich dargestellt wird. Das kann beispielsweise ein
+      großes Bild, ein Titel oder ein Textblock sein. Ein niedriger Wert
+      bedeutet, dass Nutzer den Hauptinhalt schnell sehen. Zielwert: maximal 2,5
+      Sekunden. Zwischen 2,5 und 4 Sekunden besteht Verbesserungsbedarf. Über 4
+      Sekunden gilt der Wert als schlecht.
+    </p>
 
-<h4>INP (Interaction to Next Paint) – Reaktionsfähigkeit</h4>
-<p>INP misst, wie schnell eine Website auf Nutzerinteraktionen reagiert, beispielsweise auf einen Klick auf das Menü, einen Button oder eine Formularfunktion. Ein niedriger Wert sorgt dafür, dass sich die Website flüssig und unmittelbar bedienbar anfühlt. Zielwert: maximal 200 Millisekunden. Zwischen 200 und 500 Millisekunden besteht Verbesserungsbedarf. Über 500 Millisekunden gilt der Wert als schlecht.</p>
+    <h4>INP (Interaction to Next Paint) – Reaktionsfähigkeit</h4>
+    <p>
+      INP misst, wie schnell eine Website auf Nutzerinteraktionen reagiert,
+      beispielsweise auf einen Klick auf das Menü, einen Button oder eine
+      Formularfunktion. Ein niedriger Wert sorgt dafür, dass sich die Website
+      flüssig und unmittelbar bedienbar anfühlt. Zielwert: maximal 200
+      Millisekunden. Zwischen 200 und 500 Millisekunden besteht
+      Verbesserungsbedarf. Über 500 Millisekunden gilt der Wert als schlecht.
+    </p>
 
-<h4>CLS (Cumulative Layout Shift) – visuelle Stabilität</h4>
-<p>CLS misst, wie stark sich sichtbare Seitenelemente unerwartet verschieben. Das passiert beispielsweise, wenn Bilder ohne reservierten Platz nachgeladen werden oder Schriftarten das Layout verändern. Ein niedriger Wert bedeutet, dass die Seite beim Laden stabil bleibt und Nutzer nicht versehentlich auf das falsche Element klicken. Zielwert: maximal 0,1. Zwischen 0,1 und 0,25 besteht Verbesserungsbedarf. Über 0,25 gilt der Wert als schlecht.</p>
+    <h4>CLS (Cumulative Layout Shift) – visuelle Stabilität</h4>
+    <p>
+      CLS misst, wie stark sich sichtbare Seitenelemente unerwartet verschieben.
+      Das passiert beispielsweise, wenn Bilder ohne reservierten Platz
+      nachgeladen werden oder Schriftarten das Layout verändern. Ein niedriger
+      Wert bedeutet, dass die Seite beim Laden stabil bleibt und Nutzer nicht
+      versehentlich auf das falsche Element klicken. Zielwert: maximal 0,1.
+      Zwischen 0,1 und 0,25 besteht Verbesserungsbedarf. Über 0,25 gilt der Wert
+      als schlecht.
+    </p>
 
-<h4>Welche Werte sollte ich insgesamt anstreben?</h4>
-<p>Für eine gute Nutzererfahrung sollten alle drei Core Web Vitals folgende Grenzwerte erreichen: LCP ≤ 2,5 Sekunden, INP ≤ 200 Millisekunden und CLS ≤ 0,1. Entscheidend sind die realen Nutzerdaten am 75. Perzentil. Das bedeutet, dass mindestens 75 Prozent der Seitenbesuche innerhalb dieser Grenzwerte liegen. Wenn noch keine ausreichenden Felddaten vorhanden sind, kannst du zunächst die Lighthouse-Labormessungen zur Optimierung verwenden. Diese ersetzen jedoch nicht die Messungen unter realen Nutzungsbedingungen.</p>
+    <h4>Welche Werte sollte ich insgesamt anstreben?</h4>
+    <p>
+      Für eine gute Nutzererfahrung sollten alle drei Core Web Vitals folgende
+      Grenzwerte erreichen: LCP ≤ 2,5 Sekunden, INP ≤ 200 Millisekunden und CLS
+      ≤ 0,1. Entscheidend sind die realen Nutzerdaten am 75. Perzentil. Das
+      bedeutet, dass mindestens 75 Prozent der Seitenbesuche innerhalb dieser
+      Grenzwerte liegen. Wenn noch keine ausreichenden Felddaten vorhanden sind,
+      kannst du zunächst die Lighthouse-Labormessungen zur Optimierung
+      verwenden. Diese ersetzen jedoch nicht die Messungen unter realen
+      Nutzungsbedingungen.
+    </p>
     <h3>On-Page SEO</h3>
     <p>Hier geht es um Inhalte und Struktur auf der Website</p>
     <ul>
@@ -297,6 +369,295 @@
       PageSpeed Insights (technische Performance). Diese zeigt, wie deine
       Website direkt in der Google Suche performt.
     </p>
+    <h2>Webseiten-Kampagne (SEO)</h2>
+    <p>
+      Eine SEO-Kampagne (Search Engine Optimization) ist eine strategische
+      Maßnahme, um die Sichtbarkeit einer Website in den organischen
+      Suchergebnissen von Google und anderen Suchmaschinen nachhaltig zu
+      verbessern. Ziel ist es, relevante Besucher auf die Website zu bringen,
+      potenzielle Kunden zu erreichen und langfristig mehr qualifizierte
+      Anfragen und Verkäufe zu generieren.
+    </p>
+    <p>
+      Dabei wird eine Website umfassend analysiert, strategisch optimiert und
+      kontinuierlich weiterentwickelt. Eine erfolgreiche SEO-Kampagne
+      berücksichtigt sowohl technische Faktoren als auch Inhalte, Keywords,
+      Nutzerverhalten und die Wettbewerbssituation.
+    </p>
 
+    <h3>1. Analyse der bestehenden Website</h3>
+    <p>
+      Zu Beginn jeder SEO-Kampagne wird der aktuelle Zustand der Website
+      untersucht. Dabei werden die technische Struktur, die Ladegeschwindigkeit,
+      die mobile Darstellung, die Indexierbarkeit durch Suchmaschinen und die
+      vorhandenen Inhalte überprüft.
+    </p>
+    <p>
+      Zusätzlich wird analysiert, für welche Suchbegriffe die Website bereits
+      bei Google erscheint, welche Seiten besonders viele Besucher generieren
+      und wo Optimierungspotenziale bestehen. Ziel ist es, Schwachstellen und
+      Chancen zu identifizieren und eine fundierte Ausgangsbasis für alle
+      weiteren Maßnahmen zu schaffen.
+    </p>
+
+    <h3>2. Keyword-Recherche und Suchintention</h3>
+    <p>
+      Die Keyword-Recherche ist einer der wichtigsten Bestandteile einer
+      SEO-Kampagne. Dabei wird ermittelt, welche Begriffe und Suchanfragen
+      potenzielle Kunden bei Google eingeben, um nach bestimmten Produkten,
+      Dienstleistungen oder Informationen zu suchen.
+    </p>
+    <p>
+      Untersucht werden unter anderem das monatliche Suchvolumen, die
+      Wettbewerbsintensität, die Keyword-Schwierigkeit und die Suchintention der
+      Nutzer. Besonders wichtig ist es, nicht ausschließlich Keywords mit einem
+      hohen Suchvolumen auszuwählen. Entscheidend ist vielmehr, dass die
+      Suchbegriffe zur Zielgruppe, zum Angebot und zu den wirtschaftlichen
+      Zielen des Unternehmens passen.
+    </p>
+    <p>
+      Die Ergebnisse bilden die Grundlage für die spätere Seitenstruktur, die
+      Content-Strategie und die Optimierung bestehender Inhalte.
+    </p>
+
+    <h3>3. Wettbewerbsanalyse</h3>
+    <p>
+      Im Rahmen der Wettbewerbsanalyse werden die wichtigsten Mitbewerber in den
+      Suchergebnissen untersucht. Dabei wird festgestellt, für welche Keywords
+      diese Unternehmen ranken, welche Inhalte sie veröffentlichen und wie ihre
+      Websites strukturiert sind.
+    </p>
+    <p>
+      Zusätzlich werden die Sichtbarkeit, die Backlink-Struktur, die wichtigsten
+      Unterseiten und die inhaltliche Ausrichtung der Konkurrenz betrachtet.
+      Dadurch lassen sich Wettbewerbsvorteile, ungenutzte Themenbereiche und
+      neue Möglichkeiten zur Verbesserung der eigenen Positionierung erkennen.
+    </p>
+
+    <h3>4. Technische SEO-Optimierung</h3>
+    <p>
+      Die technische Suchmaschinenoptimierung stellt sicher, dass Suchmaschinen
+      die Website problemlos aufrufen, verstehen und indexieren können.
+    </p>
+    <p>
+      Hierzu gehören unter anderem die Optimierung der Ladegeschwindigkeit, die
+      Verbesserung der mobilen Darstellung, die Überprüfung der Core Web Vitals
+      und die Behebung technischer Fehler.
+    </p>
+    <p>
+      Zusätzlich werden fehlerhafte Verlinkungen, Weiterleitungen, doppelte
+      Inhalte, XML-Sitemaps, Robots.txt-Einstellungen und Indexierungsprobleme
+      überprüft. Auch strukturierte Daten können implementiert werden, damit
+      Suchmaschinen bestimmte Inhalte und Informationen besser einordnen können.
+    </p>
+
+    <h3>5. OnPage-Optimierung</h3>
+    <p>
+      Bei der OnPage-Optimierung werden die Inhalte und Strukturen der einzelnen
+      Unterseiten verbessert, damit sie sowohl für Suchmaschinen als auch für
+      Besucher verständlich und relevant sind.
+    </p>
+    <p>
+      Dazu gehören die Optimierung von Seitentiteln (Title-Tags),
+      Meta-Beschreibungen, Überschriften, Textinhalten, Bildern, Alt-Texten und
+      internen Verlinkungen.
+    </p>
+    <p>
+      Die Inhalte werden gezielt auf relevante Keywords und die jeweilige
+      Suchintention ausgerichtet. Gleichzeitig wird darauf geachtet, dass die
+      Texte einen echten Mehrwert bieten, fachlich korrekt sind und die Fragen
+      potenzieller Kunden beantworten.
+    </p>
+
+    <h3>6. Content-Erstellung und Content-Marketing</h3>
+    <p>
+      Eine erfolgreiche SEO-Kampagne benötigt hochwertige und relevante Inhalte.
+      Deshalb werden bestehende Texte überarbeitet und bei Bedarf neue Inhalte
+      erstellt.
+    </p>
+    <p>
+      Dazu zählen beispielsweise Leistungsseiten, Branchen-Landingpages,
+      Ratgeber, Blogartikel, FAQ-Bereiche, Standortseiten und themenspezifische
+      Informationsseiten.
+    </p>
+    <p>
+      Die Inhalte orientieren sich an den Bedürfnissen der Zielgruppe und den
+      zuvor recherchierten Suchbegriffen. Sie sollen relevante Fragen
+      beantworten, Vertrauen schaffen und Besucher bei ihrer
+      Entscheidungsfindung unterstützen. Dabei steht Qualität vor Quantität.
+    </p>
+
+    <h3>7. OffPage-Optimierung und Backlink-Aufbau</h3>
+    <p>
+      Die OffPage-Optimierung umfasst Maßnahmen außerhalb der eigenen Website,
+      die zur Stärkung ihrer Bekanntheit und Autorität beitragen können.
+    </p>
+    <p>
+      Ein wichtiger Bestandteil ist der Aufbau hochwertiger und thematisch
+      relevanter Backlinks. Dabei handelt es sich um Verlinkungen von anderen
+      Websites auf die eigene Website.
+    </p>
+    <p>
+      Mögliche Quellen sind Fachportale, Branchenverzeichnisse, Presseberichte,
+      redaktionelle Beiträge, Kooperationen und thematisch relevante
+      Partnerseiten. Entscheidend ist die Qualität und Relevanz der verlinkenden
+      Websites. Ein natürlicher und nachhaltiger Linkaufbau ist wichtiger als
+      eine möglichst große Anzahl an Backlinks.
+    </p>
+
+    <h3>8. SEO-Monitoring und Erfolgskontrolle</h3>
+    <p>
+      SEO ist ein langfristiger Prozess, der regelmäßig überprüft und angepasst
+      werden muss. Deshalb werden die Ergebnisse der Kampagne kontinuierlich
+      analysiert.
+    </p>
+    <p>
+      Dazu gehören die Entwicklung der Keyword-Rankings, die organischen
+      Besucherzahlen, die Impressionen und Klicks in der Google-Suche sowie die
+      Anzahl der generierten Anfragen und Conversions.
+    </p>
+    <p>
+      Anhand dieser Daten lässt sich erkennen, welche Maßnahmen erfolgreich sind
+      und in welchen Bereichen weiterer Optimierungsbedarf besteht. Regelmäßige
+      Reportings schaffen Transparenz und ermöglichen eine datenbasierte
+      Weiterentwicklung der SEO-Strategie.
+    </p>
+
+    <h3>9. Verwendete SEO-Tools und Analyseplattformen</h3>
+    <p>
+      Für die professionelle Durchführung einer SEO-Kampagne kommen verschiedene
+      Analyse- und Optimierungstools zum Einsatz.
+    </p>
+    <p>
+      <strong>Google Search Console:</strong> Liefert Daten zu Suchanfragen,
+      Klicks, Impressionen, durchschnittlichen Positionen und
+      Indexierungsproblemen.
+    </p>
+    <p>
+      <strong>Google Analytics 4:</strong> Analysiert das Verhalten der
+      Websitebesucher, Besucherquellen und Conversions.
+    </p>
+    <p>
+      <strong>Google PageSpeed Insights:</strong> Überprüft die
+      Ladegeschwindigkeit, Performance und Core Web Vitals einer Website.
+    </p>
+    <p>
+      <strong>SISTRIX:</strong> Unterstützt bei der Analyse der
+      Google-Sichtbarkeit, Keyword-Rankings und Wettbewerber.
+    </p>
+    <p>
+      <strong>Semrush:</strong> Bietet Funktionen für Keyword-Recherche,
+      Wettbewerbsanalysen, Backlink-Auswertungen und SEO-Audits.
+    </p>
+    <p>
+      <strong>Ahrefs:</strong> Unterstützt insbesondere bei der
+      Backlink-Analyse, Keyword-Recherche und Untersuchung von Wettbewerbern.
+    </p>
+    <p>
+      <strong>Screaming Frog:</strong> Dient zur technischen Analyse von
+      Websites und hilft dabei, Fehler, fehlende Metadaten, defekte Links und
+      strukturelle Probleme zu identifizieren.
+    </p>
+    <p>
+      Die Auswahl der Tools richtet sich nach dem Umfang der Kampagne und den
+      individuellen Anforderungen des Projekts.
+    </p>
+
+    <h3>10. SEO-Strategie und Maßnahmenplanung</h3>
+    <p>
+      Nach Abschluss der Analyse wird eine individuelle SEO-Strategie
+      entwickelt. Sie legt fest, welche Maßnahmen umgesetzt werden, welche
+      Seiten optimiert werden müssen und welche Inhalte neu erstellt werden
+      sollen.
+    </p>
+    <p>
+      Dazu wird eine SEO-Roadmap erstellt, in der die einzelnen Aufgaben
+      priorisiert und zeitlich geplant werden. Die Strategie berücksichtigt
+      sowohl kurzfristige Optimierungsmöglichkeiten als auch langfristige
+      Wachstumsziele.
+    </p>
+
+    <h3>11. Dauer einer SEO-Kampagne</h3>
+    <p>
+      Suchmaschinenoptimierung ist eine langfristige Maßnahme. Erste positive
+      Entwicklungen können je nach Ausgangssituation bereits nach wenigen Wochen
+      sichtbar werden. Aussagekräftige Ergebnisse benötigen jedoch häufig
+      mehrere Monate.
+    </p>
+    <p>
+      In der Anfangsphase stehen die Analyse, Strategieentwicklung und
+      technische Optimierung im Vordergrund. Anschließend folgen die
+      kontinuierliche Verbesserung bestehender Inhalte, die Erstellung neuer
+      Seiten und weitere Maßnahmen zur Steigerung der Sichtbarkeit.
+    </p>
+    <p>
+      Je nach Wettbewerb, Branche, Website-Zustand und Umfang der Maßnahmen
+      können erste deutliche Ergebnisse nach etwa drei bis sechs Monaten
+      entstehen. In stark umkämpften Branchen kann es auch sechs bis zwölf
+      Monate oder länger dauern. Eine bestimmte Google-Position oder ein
+      konkreter Ranking-Erfolg kann nicht garantiert werden.
+    </p>
+
+    <h3>12. Kosten einer SEO-Kampagne</h3>
+    <p>
+      Die Kosten einer SEO-Kampagne hängen vom Umfang der Website, der
+      Wettbewerbssituation, den Zielen und den benötigten Maßnahmen ab.
+    </p>
+    <p>Typische Preisbereiche für einmalige SEO-Projekte sind:</p>
+    <ul>
+      <li>SEO-Audit und grundlegende Analyse: ca. 500–1.000 €</li>
+      <li>Umfangreiche SEO-Analyse: ca. 1.000–2.500 €</li>
+      <li>Keyword- und Wettbewerbsanalyse: ca. 800–2.000 €</li>
+      <li>Technisches SEO-Audit: ca. 800–2.500 €</li>
+      <li>SEO-Strategie und Maßnahmenplanung: ca. 1.000–3.000 €</li>
+      <li>OnPage-Optimierung: ca. 1.000–5.000 €</li>
+      <li>Umfangreiche SEO-Kampagne: ca. 3.000–10.000 €</li>
+    </ul>
+    <p>
+      Für eine laufende SEO-Betreuung können folgende monatliche Budgets
+      angesetzt werden:
+    </p>
+    <ul>
+      <li>Lokale Unternehmen: ca. 500–1.000 € monatlich</li>
+      <li>Kleine und mittlere Unternehmen: ca. 1.000–2.000 € monatlich</li>
+      <li>Mittelständische Unternehmen: ca. 2.000–4.000 € monatlich</li>
+      <li>Große Unternehmen: ca. 4.000–8.000 € monatlich</li>
+      <li>Umfangreiche SEO-Projekte: ab ca. 8.000 € monatlich</li>
+    </ul>
+    <p>
+      Die tatsächlichen Kosten werden individuell kalkuliert und richten sich
+      nach dem erforderlichen Arbeitsaufwand und den vereinbarten Leistungen.
+    </p>
+
+    <h3>13. Ziele einer professionellen SEO-Kampagne</h3>
+    <p>
+      Eine professionelle SEO-Kampagne verfolgt das Ziel, die digitale
+      Sichtbarkeit eines Unternehmens nachhaltig zu stärken und langfristig mehr
+      qualifizierte Besucher zu erreichen.
+    </p>
+    <ul>
+      <li>Verbesserung der organischen Google-Rankings</li>
+      <li>Erhöhung der relevanten Websitebesucher</li>
+      <li>Erschließung neuer Zielgruppen</li>
+      <li>Stärkung der Markenbekanntheit</li>
+      <li>Verbesserung der Nutzererfahrung</li>
+      <li>Aufbau thematischer Autorität</li>
+      <li>Generierung qualifizierter Kundenanfragen</li>
+      <li>Langfristige Steigerung des digitalen Unternehmenserfolgs</li>
+    </ul>
+
+    <h3>Fazit</h3>
+    <p>
+      Eine SEO-Kampagne ist weit mehr als die Optimierung einzelner Keywords
+      oder Texte. Sie verbindet technische Verbesserungen, strategische Planung,
+      Wettbewerbsanalysen, hochwertige Inhalte und kontinuierliche
+      Erfolgskontrolle zu einem ganzheitlichen Konzept.
+    </p>
+    <p>
+      Durch eine gezielte und langfristige Suchmaschinenoptimierung kann eine
+      Website ihre Position in den organischen Suchergebnissen verbessern, neue
+      potenzielle Kunden erreichen und zu einem wichtigen Kanal für die
+      nachhaltige Kundengewinnung werden.
+    </p>
   </div>
 </div>

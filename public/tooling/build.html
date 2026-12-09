@@ -432,6 +432,16 @@ output: { entryFileNames: 'assets/js/[name].js', assetsFileNames: '(assetInfo) =
       zuständig. CD wäre für Artefakte bereitstellen, Anwendung deployen und
       Deployment überprüfen zuständig.
     </p>
+    <p>Die Pipeline (einzelne automatisierte Schritte)wird jedesmal ausgeführt, wenn zB ein neuer Commit geschrieben wird oder wenn ein Merge Request erstellt wird.</p>
+    <p>Eine Pipeline enthält selbst wieder mehrere Stages (Phasen innerhalb der Pipeline) und eine Stage enthält wiederum mehrere Jobs (Aufgaben innerhalb einer Stage). Eine Stage kann zB sein "build" oder "deploy". Ein
+      Job kann zB sein "vite build" oder "rsync deploy". Stages laufen dabei nacheinander ab. Jobs innerhalb einer Stage laufen parallel ab. Wenn ein Job fehlschlägt, wird die Stage abgebrochen und die Pipeline schlägt fehl.
+    </p>
+    <h3>Runner</h3>
+    <p>Ein Runner ist eine Maschine oder VM. Er führt die Pipeline Schritte aus, sobald die Pipeline getriggert wurde. Ausgeführt wird er in einem Docker-Container oder in einer Shell. Der Runner holt sich den Job von GitLab. Bereitet die Ausführungsumgebung vor. Lädt den Quellcode herunter. Lädt gegebenenfalls benötigte Caches und Artefakte. Führt die Befehle des Jobs aus. Speichert die definierten Artefakte. Meldet den Status und die Logs an GitLab zurück.</p>
+    <h3>Artefakte</h3>
+    <p>Artefakte sind die Ergebnisse der Pipeline-Schritte beispielsweise ein fertiges Docker-Image oder ein ZIP-Paket.</p>
+    <h3>Executor</h3>
+    <p></p>
     <p>
       Ein ViewHelper kümmert sich dann um AVIF, WebP und JPG, srcset, sizes,
       lazy loading
@@ -495,6 +505,9 @@ output: { entryFileNames: 'assets/js/[name].js', assetsFileNames: '(assetInfo) =
       </code>
     </pre>
     
+    <h2>Gesamter Ablauf:</h2>
+    <img src="/assets/screenshots/ci_cd_pipeline.png" alt="Vorschau des Ablaufs einer CI/CD Pipeline" />
+
     <h2>Neues git Projekt anlegen</h2>
     <p>
       Erstelle zuerst ein Projekt auf git mit einer readme.md und öffne dann das
